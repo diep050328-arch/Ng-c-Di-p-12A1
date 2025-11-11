@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang cá nhân - Quàng Thị Ngọc Diệp</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fce4ec;
+            color: #333;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            background-color: #f48fb1;
+            color: white;
+            padding: 20px;
+            margin: 0;
+        }
+        .info {
+            margin: 30px auto;
+            background: white;
+            width: 80%;
+            max-width: 500px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        p {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <h1>Quàng Thị Ngọc Diệp</h1>
+    <div class="info">
+        <p><b>Ngày sinh:</b> 5/3/2008</p>
+        <p><b>Quê quán:</b> Sơn La</p>
+        <p><b>Sở thích:</b> Nghe nhạc, đọc sách, vẽ và học những điều mới 💖</p>
+    </div>
+</body>
+</html>
